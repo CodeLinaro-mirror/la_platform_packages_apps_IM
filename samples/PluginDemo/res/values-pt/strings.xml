@@ -19,38 +19,38 @@
     <string name="menu_remove_contact">"Excluir contato"</string>
     <string name="menu_block_contact">"Bloquear"</string>
     <string name="menu_contact_list">"Lista de contatos"</string>
-    <string name="menu_start_chat">"Enviar MI"</string>
-    <string name="menu_view_profile">"Informações de amigo"</string>
+    <string name="menu_start_chat">"Enviar mensagem instantânea"</string>
+    <string name="menu_view_profile">"Informações do amigo"</string>
     <string name="menu_end_conversation">"Encerrar conversa"</string>
-    <string name="menu_switch_chats">"Trocar chats"</string>
+    <string name="menu_switch_chats">"Alternar bate-papos"</string>
     <string name="menu_insert_smiley">"Inserir emoticons"</string>
     <string name="sign_up">"Obter uma nova conta"</string>
-    <string name="check_save_password">"Para sua segurança, se você perder o seu telefone ou ele for roubado, acesse o site no seu computador e mude sua senha."</string>
+    <string name="check_save_password">"Para a sua segurança, se o seu telefone for perdido ou roubado, acesse o site no seu computador e altere a sua senha."</string>
     <string name="buddy_list_title">"Lista de contatos - <xliff:g id="USERNAME">%1$s</xliff:g>"</string>
     <string name="label_username">"Nome de usuário:"</string>
     <string name="ongoing_conversation">"Conversas (<xliff:g id="NUMBER">%1$d</xliff:g>)"</string>
     <string name="contact_profile_title">"Informações de contato"</string>
     <string name="presence_available">"Disponível"</string>
     <string name="add_contact_title">"Adicionar contato"</string>
-    <string name="input_contact_label">"Nome de tela da pessoa que deseja adicionar:"</string>
+    <string name="input_contact_label">"Apelido da pessoa que você deseja adicionar:"</string>
     <string name="invite_label">"Adicionar amigo"</string>
   <string-array name="smiley_names">
     <item>"Feliz"</item>
     <item>"Triste"</item>
     <item>"Piscando"</item>
-    <item>"Língua de fora"</item>
+    <item>"Mostrando a língua"</item>
     <item>"Surpreso"</item>
-    <item>"Beijo"</item>
+    <item>"Beijando"</item>
     <item>"Gritando"</item>
-    <item>"Descontraído"</item>
-    <item>"Cifrão na boca"</item>
-    <item>"Bola fora"</item>
-    <item>"Constrangido"</item>
+    <item>"Tranquilo"</item>
+    <item>"Louco por dinheiro"</item>
+    <item>"Falei besteira"</item>
+    <item>"Envergonhado"</item>
     <item>"Anjo"</item>
     <item>"Indeciso"</item>
     <item>"Chorando"</item>
     <item>"Boca fechada"</item>
-    <item>"Sorrindo"</item>
+    <item>"Rindo"</item>
     <item>"Confuso"</item>
   </string-array>
   <string-array name="smiley_texts">
